@@ -1,0 +1,11 @@
+Nome de teste: Ana
+Antes: SELECT id FROM usuarios WHERE nome = 'Ana'
+SQLite: cadastro encontrado, id = 1
+Depois: consulta parametrizada, id = 1
+
+Nome de teste: D'Ávila
+Antes: SELECT id FROM usuarios WHERE nome = 'D'Ávila'
+SQLite: near "Ávila": syntax error
+Depois: consulta parametrizada, id = 2
+
+Comparação concluída. Os dois cadastros continuam no banco.

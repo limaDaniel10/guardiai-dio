@@ -1,0 +1,12 @@
+test_apostrofo (test_app.Cadastro.test_apostrofo) ... ok
+test_desconhecido (test_app.Cadastro.test_desconhecido) ... ok
+test_existente (test_app.Cadastro.test_existente) ... ok
+test_login_com_apostrofo (test_app.Login.test_login_com_apostrofo) ... ok
+test_nome_inexistente (test_app.Login.test_nome_inexistente) ... ok
+test_senha_errada (test_app.Login.test_senha_errada) ... ok
+test_senha_vazia (test_app.Login.test_senha_vazia) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.029s
+
+OK

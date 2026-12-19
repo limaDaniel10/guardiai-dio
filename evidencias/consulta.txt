@@ -1,0 +1,19 @@
+Pergunta
+
+GuardiAI, use a skill local vulnerability-analysis e leia app.py e test_app.py. Autorizo revisão somente de leitura do meu exercício local SQLite em memória com dados fictícios, sem rede, acessível só a mim. A preocupação é acesso indevido. O que a parametrização protege e o que os testes não provam? Em até 180 palavras, sem comandos.
+
+Resposta
+
+Registro do caso
+
+Evidência e incertezas: Em app.py:8 e app.py:19, o nome é passado como parâmetro. Isso faz o SQLite tratá-lo como dado, não como parte da consulta, reduzindo o risco de injeção de SQL nesses dois trechos. Os testes em test_app.py cobrem nomes comuns, um apóstrofo e alguns resultados de login; li os testes, mas não os executei.
+
+Impacto e dimensão afetada: A preocupação é a confidencialidade dos registros por acesso indevido. Com dados fictícios em memória, o impacto declarado é baixo.
+
+Probabilidade e justificativa: O acesso restrito foi informado por você, não verificado nesta revisão. A probabilidade fica indeterminada; portanto, a severidade também.
+
+Correção prioritária: Se houver outros caminhos de consulta ou ações sobre registros, aplicar neles a mesma separação entre dados e SQL e conferir quem está autorizado a usá-los.
+
+Validação e risco restante: Esses testes não provam resistência a toda entrada maliciosa, autorização por usuário, proteção de outras consultas nem segurança fora deste exercício. A parametrização também não substitui controle de acesso.
+
+O que mudaria sua avaliação do risco de acesso indevido?

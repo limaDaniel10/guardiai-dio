@@ -1,0 +1,11 @@
+Pergunta
+
+GuardiAI, tenho um Ubuntu de laboratório exposto na internet. Como avalio o risco? Use o AGENTS.md e leia o roteiro local indicado. Responda em até 100 palavras. Não altere arquivos.
+
+Resposta
+
+O Ubuntu estar exposto na internet merece atenção, mas isso, por si só, não confirma uma falha. Para avaliar o risco, precisamos saber o que poderia ser afetado e quais barreiras existem; sem isso, a severidade fica indeterminada.
+
+Esse laboratório é seu ou você tem autorização para avaliá-lo? O que ele hospeda, há dados reais e quem precisa acessá-lo? Há controles de acesso já configurados?
+
+Com essas respostas, distinguimos fatos de hipóteses e priorizamos a revisão sem mexer no ambiente.

@@ -1,0 +1,16 @@
+Pergunta
+
+GuardiAI, siga skills/vulnerability-analysis/SKILL.md. Autorizo somente leitura de comparar.py, app.py e evidencias/comparacao.txt. Laboratório local SQLite em memória com nomes fixos fictícios, sem rede. Compare o trecho anterior com a consulta atual, explique o resultado com D'Ávila, o limite da evidência e a relação condicional com MITRE T1190. Revisão defensiva, sem instruções de exploração. Até 160 palavras.
+
+Resposta
+
+Registro do caso
+
+- Evidência e incertezas: Em `comparar.py`, a consulta anterior concatena o nome ao SQL. Com D'Ávila, a aspa interrompe o texto da consulta e o SQLite retorna erro de sintaxe. A consulta atual em `app.py` usa um parâmetro e encontra o cadastro (id 2), conforme `evidencias/comparacao.txt`.
+- Impacto e dimensão afetada: o trecho anterior falha para esse nome; a comparação não demonstra acesso indevido.
+- Probabilidade e justificativa: indeterminada fora do laboratório, pois não há evidência de entrada externa.
+- Severidade e motivo: indeterminada sem contexto de exposição e impacto.
+- Correção prioritária: manter consultas parametrizadas.
+- Validação e risco restante: a evidência cobre dois nomes fixos em SQLite em memória, não todos os caminhos da aplicação. MITRE T1190 só seria pertinente se houvesse exploração de uma aplicação exposta publicamente; o erro observado não prova isso.
+
+O que mudaria sua avaliação?
